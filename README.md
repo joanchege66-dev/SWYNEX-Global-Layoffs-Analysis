@@ -1,4 +1,4 @@
-
+![Global Workforce Layoffs Cover](./global_workforce_layoffs_sql_infographic.png)
 # Global Workforce Layoffs and Industry Trends Analysis
 
 ## SWYNEX Technologies – Junior Data Analyst Internship
